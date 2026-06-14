@@ -1,15 +1,24 @@
 *{
     margin: 0%;
     padding: 0%;
+
 }
 .container{
-    width: 100vw;
-    height: 100vh;
+    gap: 30px;
     background-color: aliceblue;
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 10px;
+    flex-direction: column;
+    width: 100vw;
+    height: 100vh;
+  
+}
+.container-1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
 }
 span{
     width: 60px;
@@ -17,7 +26,7 @@ span{
     background-color: black;
     display: inline-block;
     border-radius: 50%;
-    animation-name: loading;
+    animation-name: bounce;
     animation-duration: 1s;
     animation-iteration-count: infinite;
     animation-timing-function: linear;
@@ -33,7 +42,7 @@ span:nth-child(3){
     animation-delay: 0.6s;
 }
 
-@keyframes loading{
+@keyframes bounce{
     0%{
         transform: translateY(0px);
     }
@@ -49,4 +58,99 @@ span:nth-child(3){
     100%{
         transform: translateY(0px);
     }
+}
+.loader{
+    display:flex;
+    gap:10px;
+}
+
+h1{
+    font-family:sans-serif;
+}
+
+p{
+    color: #808488 ;
+    
+}
+
+
+/* 
+Animation-two */
+
+.container-2{
+  
+   
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.ball1{
+     width: 60px;
+    height: 60px;
+    background-color: black;
+    display: inline-block;
+    border-radius: 50%;
+    animation-name: pulse;
+    animation-duration: 1.5s;
+    animation-iteration-count: infinite;
+   
+    animation-delay: 0s;
+     animation-timing-function: ease-in-out;
+    
+    
+}
+.ball2{
+     width: 60px;
+    height: 60px;
+    background-color: black;
+    display: inline-block;
+    border-radius: 50%;
+    animation-name: pulse;
+    animation-duration: 1.5s;
+    animation-iteration-count: infinite;
+   
+    animation-delay: 0.2s;
+     animation-timing-function: ease-in-out;
+}
+.ball3{
+    width: 60px;
+    height: 60px;
+    background-color: black;
+    display: inline-block;
+    border-radius: 50%;
+    animation-name: pulse;
+    animation-duration: 1.5s;
+    animation-iteration-count: infinite;
+   
+    animation-delay: 0.4s;
+    animation-timing-function: ease-in-out;
+   
+    
+}
+@keyframes pulse{
+    0%{
+        transform: scale(1);
+      }
+    25%{
+        transform: scale(0);
+    }
+    50%{
+        transform: scale(1);
+    }
+    75%{
+        transform: scale(0);
+    }
+    100%{
+        transform: scale(1);
+    }
+}
+.animations{
+    margin-top: 100px;
+    display: flex;
+    flex-direction: row;
+    gap: 140px;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
 }
